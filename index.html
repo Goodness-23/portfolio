@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adewusi Goodness Abidemi | Jasope Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Jasope</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <img src="Jasope.jpg" alt="Jasope" class="hero-img">
+      <div class="hero-text">
+        <h1>Hello, I'm Adewusi Goodness Abidemi (Jasope)</h1>
+        <p>I'm a multi-talented creative passionate about words, art, and innovation. Spoken word artist, poet, writer, actress, podcaster, public speaker, content creator, and tech enthusiast. I believe in using my voice and creativity to spark purpose, healing, and transformation. I'm also a frontend web developer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="valencia.jpg" alt="Valecia School Clone">
+        <h3>Valecia School Clone</h3>
+        <p>Cloning the school's website with responsive design and modern UI.</p>
+      </div>
+      <div class="project-card">
+        <img src="medilab.jpg" alt="Medilab Health Care Website">
+        <h3>Medilab Health Care</h3>
+        <p>Health care website focusing on medicine and appointments.</p>
+      </div>
+      <div class="project-card">
+        <img src="ecommerce.jpg" alt="Ecommerce Website">
+        <h3>Ecommerce Website</h3>
+        <p>Online store with modern UI, product pages, and shopping cart.</p>
+      </div>
+      <div class="project-card">
+        <img src="weather.jpg" alt="Nigerian Weather App">
+        <h3>Nigerian Weather App</h3>
+        <p>Weather application showing forecasts for cities in Nigeria.</p>
+      </div>
+      <div class="project-card">
+        <img src="qiz.jpg" alt="Quiz App">
+        <h3>Quiz App</h3>
+        <p>Interactive quiz application with scoring and timer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm" action="https://formspree.io/f/meogveaj" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+      <p id="formStatus" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Adewusi Goodness Abidemi | Jasope</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
